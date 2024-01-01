@@ -1,4 +1,4 @@
 # Remote Control Centre (RCC) 
 
-[Home](../Home.md)
+[Home](./Home)
 
