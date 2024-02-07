@@ -8,3 +8,5 @@ This GitHub repository contains [Configuration](https://github.com/omi-iost/open
 - Remote Control Centre ([RCC](./HomeRcc))
 
 The configuration data can be loaded by the application [ioStudio Basic](https://www.iostudiotech.com/iostudio-basic).
+
+The implementation is done in parallel with the development of the [OpenBridge web components >>](./HomeOpenBridge)
