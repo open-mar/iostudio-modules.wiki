@@ -1,4 +1,4 @@
-# OpenBridge (MASS) 
+# OpenBridge web-components
 
 [Home](./)
 
