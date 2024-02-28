@@ -56,6 +56,51 @@ The following components are used for making an application framework:
 |[ObNotificationMessage](https://openbridge-storybook.web.app/?path=/docs/application-notification-message--docs)|Notification view of 1 or 2 ObNotificationMessageItem in the top bar|
 |[ObScrollbar](https://openbridge-storybook.web.app/?path=/docs/application-scrollbar--docs)|Scrolls the application view|
 
+The components below can be used for creating a menu:
+
+![ComponentsMenu](./Images/ComponentsMenu.png)
+
+|Class name|Description|
+|----------|-----------|
+|[ObBreadcrump](https://openbridge-storybook.web.app/?path=/docs/menu-breadcrumb--docs)|Indication of which page is active|
+|[ObContextMenu](https://openbridge-storybook.web.app/?path=/docs/menu-context-menu--docs)|Flyout menu attached to another component|
+|[ObNavigationMenu](https://openbridge-storybook.web.app/?path=/docs/menu-navigation-menu--docs)|Checked or un-checked main menu items (ObNavigationItem) for an application|
+
+To get a user input, the below components can be used:
+
+![ComponentsInputs](./Images/ComponentsInputs.png)
+
+|Class name|Description|
+|----------|-----------|
+|[ObInput](https://openbridge-storybook.web.app/?path=/docs/input-input--docs)|Text input or password input from the user|
+|[ObSlider](https://openbridge-storybook.web.app/?path=/docs/input-slider--docs)|Number value input from min to max value|
+
+The following components can be used to notify the user:
+
+![ComponentsAlertsNotifications](./Images/ComponentsAlertsNotifications.png)
+
+|Class name|Description|
+|----------|-----------|
+|[ObTooltip](https://openbridge-storybook.web.app/?path=/docs/alerts-notifications-tooltip--docs)|Flyout tip about a component|
+
+Other components:
+
+|Class name|Description|
+|----------|-----------|
+|ObDivider|Horizontal or vertical line separating differnt grids in the view|
+|[ObTable](https://openbridge-storybook.web.app/?path=/docs/tables-table--docs)|List of table items such as alarms|
+
+Applications can contain user interface components for navigation and instrumentation:
+
+![NavigationInstruments](./Images/NavigationInstruments.png)
+
+|Class name|Description|
+|----------|-----------|
+|[ObThruster](https://openbridge-storybook.web.app/?path=/docs/navigation-instruments-thruster--docs)|Instrument for a thruster|
+|[ObWatch](https://openbridge-storybook.web.app/?path=/docs/building-blocks-watch--docs)|Circular sector with ticks|
+|[ObAzimuthThruster](https://openbridge-storybook.web.app/?path=/docs/navigation-instruments-azimuth-thruster--docs)|Instrument for am azimiuth thruster|
+
+
 
 
 
