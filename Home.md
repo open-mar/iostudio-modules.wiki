@@ -9,4 +9,4 @@ This GitHub repository contains [Configuration](https://github.com/omi-iost/open
 
 The configuration data can be loaded by the application [ioStudio Basic](https://www.iostudiotech.com/iostudio-basic).
 
-The implementation is done in parallel with the development of the [OpenBridge web components >>](https://github.com/Ocean-Industries-Concept-Lab/openbridge-webcomponents). This site will enable the participants to also build an [OpenBridgeApp](./HomeOpenBridge) test application. This [OpenBridgeApp](./HomeOpenBridge) application is built for Windows, Linux, mobile phone or WebAssembly.
+The implementation is done in parallel with the development of the [OpenBridge web components >>](https://github.com/Ocean-Industries-Concept-Lab/openbridge-webcomponents). This site will enable a participant to also build an [OpenBridgeApp](./HomeOpenBridge) test application. This [OpenBridgeApp](./HomeOpenBridge) application is built for Windows, Linux, mobile phone or WebAssembly.
