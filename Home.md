@@ -5,8 +5,8 @@ This GitHub repository contains [Configuration](https://github.com/omi-iost/open
 - Maritime Autonomous Suface Ship ([MASS](./HomeMass))
 - Unmanned Surface Vehicle ([USV](./HomeUsv))
 - Autonomous Underwater Vehicle ([AUV](./HomeAuv))
-- Remote Control Centre ([RCC](./HomeRcc))
+- Remote Operation Centre ([ROC](./HomeRoc))
 
 The configuration data can be loaded by the application [ioStudio Basic](https://www.iostudiotech.com/iostudio-basic).
 
-The implementation is done in parallel with the development of the [OpenBridge web components >>](./HomeOpenBridge)
+The implementation is done in parallel with the development of the [OpenBridge web components >>](https://github.com/Ocean-Industries-Concept-Lab/openbridge-webcomponents). This site will enable the participants to also build an [OpenBridgeApp](./HomeOpenBridge) test application. This [OpenBridgeApp](./HomeOpenBridge) application is built for Windows, Linux, mobile phone or WebAssembly.
