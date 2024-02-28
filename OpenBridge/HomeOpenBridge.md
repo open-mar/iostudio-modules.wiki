@@ -42,7 +42,7 @@ A core component is the button:
 
 The following components are used for making an application framework:
 
-![ComponentsApplication](.Images/ComponentsApplication.png)
+![ComponentsApplication](./Images/ComponentsApplication.png)
 
 |Class name|Description|
 |----------|-----------|
